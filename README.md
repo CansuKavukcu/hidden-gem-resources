@@ -66,6 +66,7 @@ The rest is pretty cool too, but these deserve a special place :)
 - [SourcingLab](https://www.sourcinglab.io/)
 - [the Balazs'Boolean Builder](https://docs.google.com/spreadsheets/d/1v27Oybrv9H5sn3MMD76clLp2B4mwhA7OtUkfQzlNu8w/edit#gid=413477126) - A public Google spreadsheet that helps you build a boolean search string (both standard and Linkedin style).
 - [IDCrawl](https://www.idcrawl.com/) - A people search engine which allows you to search for people, usernames, and phone numbers.
+- [UserSearch](https://usersearch.com/) - Research usernames, email addresses and phone numbers across public and premium data sources in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - [Free People Search tool](https://freepeoplesearchtool.com/#gsc.tab=0) - A Google Custom Search tweaked to help you perform X-ray type people searches.
 
 ## A MUST-HAVE
